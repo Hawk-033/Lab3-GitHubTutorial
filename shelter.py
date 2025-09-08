@@ -25,4 +25,4 @@ else:
 
 # Calculate total number of animals at the shelter
 total = num_dogs + num_cats
-xprint(f'TOTAL shelter population is {str(total)} animals')
+print(f'TOTAL shelter population is {str(total)} animals')
